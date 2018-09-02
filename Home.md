@@ -7,3 +7,4 @@ Documentação do projeto criado para o desafio: [softplan-desafio-fullstack](ht
 1. [Como executar o projeto](Executar-o-projeto)
 2. [Estrutura e organização do projeto](Estrutura)
 3. [Como funciona a aplicação](Funcionamento)
+4. [Stack back-end](Stack-back-end)
