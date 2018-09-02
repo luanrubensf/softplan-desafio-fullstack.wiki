@@ -1,1 +1,3 @@
 Documentação do projeto criado para o desafio: [softplan-desafio-fullstack](https://github.com/g-cpa-squad-produto/softplan-desafio-fullstack)
+
+[Clique aqui](Executar-o-projeto) para saber como executar o projeto.
